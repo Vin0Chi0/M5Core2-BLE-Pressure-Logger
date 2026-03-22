@@ -1,0 +1,20 @@
+# 編譯產生的二進位檔
+build/
+*.elf
+*.bin
+*.hex
+
+# 作業系統產生的檔案
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 專案特定不需上傳的檔案
+debug.cfg
+debug_custom.json
+esp32.svd
+*.pptx

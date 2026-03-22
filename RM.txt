@@ -1,0 +1,9 @@
+2024/05/12 
+	- 把不需要的.c file刪除
+	- compile比較快
+	- 仍需先刷rtc
+
+2024/05/30
+	- 新增RTC setting button
+	- BtnA: set RTC with built-in keyboard
+	- 有RTC防呆功能
